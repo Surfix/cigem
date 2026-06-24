@@ -4,307 +4,702 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      IGREM | Institute for Geospatial Research and Environmental Monitoring
+      IGREM — Institute for Geospatial Research and Environmental Monitoring
     </title>
     <meta
       name="description"
-      content="Spatial innovation for resilient communities. World leading applied geospatial research and consulting centre."
+      content="IGREM is an applied research institute harnessing geospatial science and AI to advance environmental sustainability and climate resilience."
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%231F4D3F'/%3E%3Cpath d='M24 10c-9 8-9 20 0 28 9-8 9-20 0-28z' fill='none' stroke='%23A9DCCB' stroke-width='2'/%3E%3Ccircle cx='24' cy='22' r='4' fill='%23C2703D'/%3E%3C/svg%3E"
+    />
   </head>
   <body>
-    <!-- Header/Navigation -->
-    <header>
-      <div class="container nav">
-        <h1 class="logo">IGREM</h1>
+    <!-- ===================== HEADER / NAV ===================== -->
+    <header class="site-header">
+      <div class="nav-inner">
+        <a href="index.html" class="brand">
+          <svg
+            class="brand-mark"
+            viewBox="0 0 48 48"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <circle
+              cx="24"
+              cy="24"
+              r="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              opacity="0.55"
+            />
+            <path
+              d="M24 4 V44 M4 24 H44"
+              stroke="currentColor"
+              stroke-width="1"
+              opacity="0.35"
+            />
+            <path
+              d="M24 10 C 15 18, 15 30, 24 38 C 33 30, 33 18, 24 10 Z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <circle cx="24" cy="22" r="4.2" fill="currentColor" />
+          </svg>
+          <span class="brand-word"
+            >IGREM<small>Geospatial Research Institute</small></span
+          >
+        </a>
 
-        <nav>
-          <ul>
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
         </nav>
+
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-outline-light btn-text"
+            >Get in Touch</a
+          >
+          <button
+            class="hamburger"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
     </header>
 
-    <!-- Hero -->
-    <section class="hero">
-      <div class="overlay"></div>
-
-      <div class="hero-content">
-        <h2>Spatial Innovation for Resilient Communities</h2>
-
-        <p>
-          We turn spatial data to decisive, actionable intelligence to address
-          solve environmental and development challenges across vulnerable
-          communities.
-        </p>
-
-        <a href="services.html" class="btn">Explore Services</a>
-      </div>
-    </section>
-
-    <!-- ── Ticker Strip ── -->
-    <div class="intro-strip">
-      <div class="intro-strip-inner">
-        <span>Urban Planning</span><span class="dot">◆</span>
-        <span>Remote Sensing</span><span class="dot">◆</span>
-        <span>Climate Change</span><span class="dot">◆</span>
-        <span>GIS Analytics</span><span class="dot">◆</span>
-        <span>Oil &amp; Gas</span><span class="dot">◆</span>
-        <span>Agriculture</span><span class="dot">◆</span>
-        <span>Humanitarian Response</span><span class="dot">◆</span>
-        <span>Spatial Modelling</span><span class="dot">◆</span>
-        <span>Policy Advisory</span><span class="dot">◆</span>
-        <span>Capacity Building</span><span class="dot">◆</span>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Mobile">
+        <a href="index.html"><span class="num">01</span> Home</a>
+        <a href="services.html"><span class="num">02</span> Services</a>
+        <a href="projects.html"><span class="num">03</span> Projects</a>
+        <a href="about.html"><span class="num">04</span> About</a>
+        <a href="contact.html"><span class="num">05</span> Contact</a>
+      </nav>
+      <div class="mobile-meta">
+        Ibadan, Oyo State, Nigeria<br />
+        info@igrem.org
       </div>
     </div>
 
-    <!-- ABOUT IGREM -->
-    <section class="about-preview section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Who We Are</h2>
-          <p>We bridge the gap between data, understanding and actions.</p>
-        </div>
-        <div class="grid-2">
-          <div style="margin: auto 0">
-            <p>
-              The Institute for Geospatial Research and Environmental Monitoring
-              (IGREM) is an applied research and consulting centre dedicated to
-              harnessing the power of geospatial science for for tackling
-              environmental issues.
-            </p>
+    <main>
+      <!-- ===================== HERO ===================== -->
+      <section class="hero">
+        <video
+          class="hero-media"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.pexels.com/videos/29103979/africa-apartments-blue-sky-buildings-29103979.jpeg?auto=compress&cs=tinysrgb&w=1920"
+        >
+          <source
+            src="https://videos.pexels.com/video-files/29103979/12573632_2560_1440_30fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="hero-overlay"></div>
 
-            <p>
-              We combine GeoAI with deep local knowledge to deliver insights
-              that drive smarter decisions for government, industry, and civil
-              society.
-            </p>
-          </div>
-          <div class="about-image">
-            <img src="assets/images/about-igrem.jpg" alt="IGREM Environment" />
-          </div>
-        </div>
-        <!-- <div class="about-text">
-          <div class="section-header">
-            <h2>Who We Are</h2>
-            <p>We bridge the gap between data, understanding and actions.</p>
-          </div>
+        <span class="coord-tag tl on-dark">07.3775&deg; N, 3.9470&deg; E</span>
+        <span class="coord-tag tr on-dark">IGREM &middot; EST. 2026</span>
 
-          <p>
-            The Institute for Geospatial Research and Environmental Monitoring
-            (IGREM) is an applied research and consulting centre dedicated to
-            harnessing the power of geospatial science for for tackling
-            environmental issues.
+        <div class="hero-inner">
+          <h1>Spatial intelligence for <em>resilient</em> communities</h1>
+          <p class="hero-lead">
+            We turn spatial data into decisions to protect land, water, and the
+            communities who depend on them.
           </p>
-
-          <p>
-            We combine GeoAI with deep local knowledge to deliver insights that
-            drive smarter decisions for government, industry, and civil society.
-          </p>
-        </div>
-
-        <div class="about-image">
-          <img src="assets/images/about-igrem.jpg" alt="IGREM Environment" />
-        </div> -->
-      </div>
-    </section>
-
-    <!-- WHAT WE DO -->
-    <section class="services-preview section topo-bg">
-      <div class="container">
-        <div class="section-header">
-          <h2>What We Do</h2>
-
-          <p>
-            From satellite image analysis to UAV and ground surveys, we deliver
-            geospatial intelligence at every scale.
-          </p>
-        </div>
-
-        <div class="grid-2">
-          <div class="service-item">
-            <h3>Remote Sensing & Earth Observation</h3>
-
-            <p>
-              Remote sensing data analysis for land cover mapping, change
-              detection, environmental monitoring, and agricultural assessments
-              across Nigeria.
-            </p>
-          </div>
-
-          <div class="service-item">
-            <h3>GIS Consulting & Spatial Analysis</h3>
-
-            <p>
-              Custom geospatial analysis, database design, and spatial modelling
-              to support planning, infrastructure, and investment decision
-              making.
-            </p>
-          </div>
-
-          <div class="service-item">
-            <h3>Spatial Data Products & Dashboards</h3>
-
-            <p>
-              Interactive web maps, decision dashboards, and curated spatial
-              datasets for government agencies, NGOs, and private sector
-              clients.
-            </p>
-          </div>
-
-          <div class="service-item">
-            <h3>Policy Briefs & Research Reports</h3>
-
-            <p>
-              Rigorous, evidence-based spatial research translated into
-              accessible policy briefs for decision-makers and development
-              organisations.
-            </p>
-          </div>
-
-          <div class="service-item">
-            <h3>Training & Capacity Building</h3>
-
-            <p>
-              Workshops, short courses, and institutional training in GIS,
-              remote sensing, and spatial data science for organisations and
-              professionals.
-            </p>
-          </div>
-
-          <div class="service-item">
-            <h3>Connecting Talent To Opportunities</h3>
-
-            <p>
-              Building a community that connects underprivileged GIS talent with
-              global jobs, fellowships, scholarships, and grant opportunities.
-            </p>
+          <div class="hero-ctas">
+            <a href="projects.html" class="btn btn-primary">
+              View Our Work
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="about.html" class="btn btn-outline-light">Our Mission</a>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- PRIORITY SECTORS -->
-    <section class="sectors section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Priority Sectors</h2>
-
-          <p>
-            We focuses on the sectors where geospatial intelligence creates the
-            greatest value for Nigeria’s development.
-          </p>
+        <div class="hero-scroll-cue">
+          <span>Scroll</span>
+          <span class="line"></span>
         </div>
+      </section>
 
-        <div class="grid-2">
-          <div class="sector-item">
-            <h3>Urban Planning & Infrastructure</h3>
-
-            <p>
-              Land use mapping, urban growth analysis, infrastructure siting,
-              and development suitability assessments.
-            </p>
-          </div>
-
-          <div class="sector-item">
-            <h3>Climate Change & Environment</h3>
-
-            <p>
-              Flood risk analysis, erosion monitoring, deforestation assessment,
-              and climate adaptation planning.
-            </p>
-          </div>
-
-          <div class="sector-item">
-            <h3>Oil & Gas / Natural Resources</h3>
-
-            <p>
-              Pipeline corridor mapping, spill monitoring, environmental
-              baseline studies, and land conflict analysis.
-            </p>
-          </div>
-
-          <div class="sector-item">
-            <h3>Government & Public Sector</h3>
-
-            <p>
-              Spatial planning support, electoral geography, health access
-              mapping, and infrastructure analytics.
-            </p>
-          </div>
-
-          <div class="sector-item">
-            <h3>Agriculture & Food Security</h3>
-
-            <p>
-              Crop monitoring, yield estimation, land suitability analysis, and
-              drought intelligence.
-            </p>
-          </div>
-
-          <div class="sector-item">
-            <h3>Security & Humanitarian Response</h3>
-
-            <p>
-              Displacement mapping, conflict monitoring, emergency response
-              planning, and risk intelligence.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project Section -->
-
-    <!-- ── CTA Banner ── -->
-    <section class="cta section">
-      <div
-        class="container center"
-        style="
-          background: var(--amber-lt);
-          border-radius: 24px;
-          padding: 64px 56px;
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          gap: 40px;
-          flex-wrap: wrap;
-        "
+      <!-- ===================== OBJECTIVE / INTRO SPLIT ===================== -->
+      <section
+        class="section coord-frame"
+        style="background: var(--color-white)"
       >
-        <h2>Building Africa’s Next Geospatial Intelligence Hub</h2>
+        <!-- <span class="coord-tag tl">FIG. 01 &mdash; OUR OBJECTIVE</span> -->
+        <div class="container">
+          <div class="split reveal">
+            <div class="split-text">
+              <span class="eyebrow">What we do</span>
+              <h2>
+                Bridging the gap between geospatial data and decisions that
+                matter
+              </h2>
+              <p class="lede">
+                The Institute for Geospatial Research and Environmental
+                Monitoring (IGREM) is an applied research and consulting centre
+                dedicated to harnessing the power of geospatial science for for
+                tackling environmental issues.
+              </p>
+              <p>
+                We acquire, model, and translate geospatial data into reports,
+                maps, dashboards, applications and insights that drive smarter
+                decisions for governments, institutions, and communities.
+              </p>
+              <!-- <div class="stat-row">
+                <div>
+                  <span class="stat-num">4</span>
+                  <span class="stat-label">Integrated service pillars</span>
+                </div>
+                <div>
+                  <span class="stat-num">6+</span>
+                  <span class="stat-label">Sectors served</span>
+                </div>
+                <div>
+                  <span class="stat-num">Africa</span>
+                  <span class="stat-label">Rooted, globally positioned</span>
+                </div>
+              </div> -->
+            </div>
+            <div class="split-media">
+              <img
+                src="https://images.pexels.com/photos/30596224/pexels-photo-30596224.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Satellite view of a landmass from space, showing coastline and terrain detail used in earth observation research."
+              />
+              <span class="media-frame-tag">SAT &middot; OPTICAL</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <p>
-          Partner with IGREM for data-driven environmental, urban and
-          infrastructure solutions.
-        </p>
+      <!-- ===================== SECTORS STRIP ===================== -->
+      <section class="section-sm bg-paper-dim">
+        <div class="container text-center reveal">
+          <span class="eyebrow" style="justify-content: center"
+            >Where we work</span
+          >
+          <h3 style="max-width: 560px; margin-inline: auto">
+            Geospatial intelligence applied across the sectors that shape
+            development
+          </h3>
+          <div
+            class="sector-chips"
+            style="justify-content: center; margin-top: var(--space-lg)"
+          >
+            <span class="sector-chip"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1"
+                /></svg
+              >Urban & Infrastructure</span
+            >
+            <span class="sector-chip"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M12 2v6m0 0L8 5m4 3l4-3M5 12h14M7 12c-2 3-2 6 0 9m10-9c2 3 2 6 0 9"
+                /></svg
+              >Oil & Gas</span
+            >
+            <span class="sector-chip"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M12 3c4 3 6 6 6 10a6 6 0 1 1-12 0c0-4 2-7 6-10z"
+                /></svg
+              >Natural Resources</span
+            >
+            <span class="sector-chip"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M12 2 3 7l9 5 9-5-9-5zM3 12l9 5 9-5M3 17l9 5 9-5"
+                /></svg
+              >Agriculture</span
+            >
+            <span class="sector-chip"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M12 2 2 7v6c0 5 4 8 10 9 6-1 10-4 10-9V7l-10-5z"
+                /></svg
+              >Security</span
+            >
+            <span class="sector-chip"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path
+                  d="M19 14c1.5-1.5 2-3 2-4.5A4.5 4.5 0 0 0 12 8a4.5 4.5 0 0 0-9 1.5c0 1.5.5 3 2 4.5l7 7 7-7z"
+                /></svg
+              >Health</span
+            >
+          </div>
+        </div>
+      </section>
 
-        <a href="contact.html" class="btn">Contact Us</a>
-      </div>
-    </section>
+      <!-- ===================== PILLAR STORYTELLING SECTIONS ===================== -->
+      <!-- Fixed-background parallax sections — one per core service, each with
+     its own CTA — mirrors the Foundry / Funding / Analytic rhythm. -->
 
-    <footer>
-      <div class="container footer-grid">
-        <div>
-          <h3>IGREM</h3>
-          <p>Institute for Geospatial Research and Environmental Monitoring</p>
+      <section class="pillar" id="pillar-acquisition">
+        <video
+          class="pillar-bg is-active"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.pexels.com/videos/3125396/free-video-3125396.jpg?auto=compress&cs=tinysrgb&w=1920"
+        >
+          <source
+            src="https://videos.pexels.com/video-files/3125396/3125396-uhd_2560_1440_25fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="pillar-overlay"></div>
+        <div class="container">
+          <div class="pillar-content reveal">
+            <span class="pillar-index"
+              >01 &middot; Data Acquisition &amp; Integration</span
+            >
+            <h2>We monitor the earth from every vantage point</h2>
+            <p>
+              Satellite, airborne (helicopter and UAV), and ground-based
+              platforms feed high-quality, spatially accurate datasets into
+              robust spatial data infrastructures — built for accessibility,
+              interoperability, and scale.
+            </p>
+            <!-- <a href="services.html#acquisition" class="btn btn-ghost-light"
+              >Explore this service &nbsp;&rarr;</a
+            > -->
+          </div>
+        </div>
+      </section>
+
+      <section class="pillar" id="pillar-analytics">
+        <video
+          class="pillar-bg"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.pexels.com/videos/33643208/aerial-drone-fire-south-africa-33643208.jpeg?auto=compress&cs=tinysrgb&w=1920"
+        >
+          <source
+            src="https://videos.pexels.com/video-files/33643208/14296651_2560_1440_24fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="pillar-overlay"></div>
+        <div class="container">
+          <div class="pillar-content reveal">
+            <span class="pillar-index"
+              >02 &middot; Data Modelling &amp; Analytics</span
+            >
+            <h2>We turn signals into foresight</h2>
+            <p>
+              Advanced data analytics and emerging GeoAI monitor, analyze, and
+              predict environmental change — from wildfire spread to drought
+              stress — enabling evidence-based planning before a crisis peaks.
+            </p>
+            <!-- <a href="services.html#analytics" class="btn btn-ghost-light"
+              >Explore this service &nbsp;&rarr;</a
+            > -->
+          </div>
+        </div>
+      </section>
+
+      <section class="pillar" id="pillar-insight">
+        <video
+          class="pillar-bg"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.pexels.com/videos/3574631/free-video-3574631.jpg?auto=compress&cs=tinysrgb&w=1920"
+        >
+          <source
+            src="https://videos.pexels.com/video-files/3574631/3574631-uhd_2560_1440_30fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="pillar-overlay"></div>
+        <div class="container">
+          <div class="pillar-content reveal">
+            <span class="pillar-index">03 &middot; Insight Generation</span>
+            <h2>We translate complexity into clarity</h2>
+            <p>
+              Reports, maps, dashboards, applications and insights generated
+              from dense geospatial datasets for improved decision making.
+            </p>
+            <!-- <a href="services.html#insight" class="btn btn-ghost-light"
+              >Explore this service &nbsp;&rarr;</a
+            > -->
+          </div>
+        </div>
+      </section>
+
+      <section class="pillar" id="pillar-solutions">
+        <video
+          class="pillar-bg"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.pexels.com/videos/33638080/aerial-africa-drone-farm-33638080.jpeg?auto=compress&cs=tinysrgb&w=1920"
+        >
+          <source
+            src="https://videos.pexels.com/video-files/33638080/14294931_2560_1440_24fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="pillar-overlay"></div>
+        <div class="container">
+          <div class="pillar-content reveal">
+            <span class="pillar-index"
+              >04 &middot; Context-Specific Solutions</span
+            >
+            <h2>We build for where you are, not a generic elsewhere</h2>
+            <p>
+              Early warning systems, risk assessments, and digital platforms
+              designed around the realities of the communities we serve —
+              deployable at local, national, and regional scale.
+            </p>
+            <a href="services.html#solutions" class="btn btn-ghost-light"
+              >Explore our services &nbsp;&rarr;</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FEATURED PROJECTS ===================== -->
+      <section
+        class="section coord-frame"
+        style="background: var(--color-white)"
+      >
+        <!-- <span class="coord-tag tl">FIG. 02 &mdash; SELECTED WORK</span> -->
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Work &amp; impact</span>
+            <h2>
+              Geospatial intelligence, applied to real and urgent problems
+            </h2>
+            <p class="lede">
+              From invisible fishing fleets in the Gulf of Guinea to flood-prone
+              coastlines in Lagos, our portfolio shows what becomes possible
+              when data, analytics, and implementation are integrated end to
+              end.
+            </p>
+          </div>
+
+          <div class="grid grid-3">
+            <a href="projects.html#maritime" class="project-card reveal">
+              <img
+                src="https://images.pexels.com/videos/27469034/aerial-photography-blue-boat-cinematic-27469034.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Aerial view of a vessel on open water, representative of maritime monitoring."
+              />
+              <div class="project-card-body">
+                <span class="project-tag">Maritime Governance</span>
+                <h3>Illuminating Invisible Fishing in the Gulf of Guinea</h3>
+                <span class="project-loc"
+                  >West Central Gulf of Guinea, Nigeria EEZ</span
+                >
+              </div>
+            </a>
+            <a
+              href="projects.html#connectivity"
+              class="project-card reveal reveal-delay-1"
+            >
+              <img
+                src="assets/img/makoko-community.jpg"
+                alt="Waterfront community in Lagos, Nigeria, representative of digital inclusion research."
+              />
+              <div class="project-card-body">
+                <span class="project-tag">Digital Inclusion</span>
+                <h3>
+                  GeoAI-Driven Assessment of Internet Connectivity in Nigeria
+                </h3>
+                <span class="project-loc"
+                  >Nationwide, with focus on Makoko, Lagos</span
+                >
+              </div>
+            </a>
+            <a
+              href="projects.html#coastwatch"
+              class="project-card reveal reveal-delay-2"
+            >
+              <img
+                src="https://images.pexels.com/videos/3574631/free-video-3574631.jpg?auto=compress&cs=tinysrgb&w=900"
+                alt="Aerial view of flooding along a river, representative of coastal flood risk monitoring."
+              />
+              <div class="project-card-body">
+                <span class="project-tag">Climate Resilience</span>
+                <h3>CoastWatch Lagos: Community-Powered Flood Intelligence</h3>
+                <span class="project-loc">Ikorodu &amp; Badagry, Lagos</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="text-center reveal" style="margin-top: var(--space-lg)">
+            <a href="projects.html" class="btn btn-outline"
+              >View All Projects
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== VALUES (on canopy background) ===================== -->
+      <section class="section bg-canopy coord-frame">
+        <!-- <span class="coord-tag tl on-dark">FIG. 03 &mdash; CORE VALUES</span> -->
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow on-dark">What guides us</span>
+            <h2>Four commitments that shape every engagement</h2>
+          </div>
+          <div class="grid grid-2">
+            <div class="value-card reveal">
+              <h3>Excellence</h3>
+              <p>
+                We deliver high-quality, evidence-based research and projects
+                that provide a reliable foundation for policy and
+                decision-making.
+              </p>
+            </div>
+            <div class="value-card reveal reveal-delay-1">
+              <h3>Purpose-oriented</h3>
+              <p>
+                We don't use technology for its own sake — we leverage GeoAI and
+                spatial tools specifically to solve pressing environmental and
+                societal challenges.
+              </p>
+            </div>
+            <div class="value-card reveal reveal-delay-2">
+              <h3>Community-centred</h3>
+              <p>
+                Our success is measured by the resilience of the communities we
+                serve. We prioritize solutions that protect lives, livelihoods,
+                and local ecosystems.
+              </p>
+            </div>
+            <div class="value-card reveal reveal-delay-3">
+              <h3>Collaboration</h3>
+              <p>
+                We believe in the power of partnership — with governments,
+                industry, academia, and the research institutions working
+                alongside us.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CTA BAND ===================== -->
+      <section
+        class="cta-band coord-frame"
+        style="background: var(--color-white)"
+      >
+        <!-- <span class="coord-tag tl">FIG. 04 &mdash; START HERE</span> -->
+        <div class="container">
+          <div class="reveal">
+            <span class="eyebrow" style="justify-content: center"
+              >Spatial Innovation for Resilient Communities</span
+            >
+            <h2>
+              Have an environmental challenge that needs a spatial answer?
+            </h2>
+            <p class="lede" style="margin-inline: auto">
+              Whether you're a government agency, an NGO, or a research partner
+              — let's talk about how geospatial intelligence can move your work
+              from data to decision.
+            </p>
+            <div class="cta-band-actions">
+              <a href="contact.html" class="btn btn-primary"
+                >Start a Conversation</a
+              >
+              <a href="services.html" class="btn btn-outline"
+                >See Our Services</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-brand">
+              <svg
+                viewBox="0 0 48 48"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  opacity="0.55"
+                />
+                <path
+                  d="M24 10 C 15 18, 15 30, 24 38 C 33 30, 33 18, 24 10 Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <circle cx="24" cy="22" r="4.2" fill="currentColor" />
+              </svg>
+              IGREM
+            </div>
+            <p>
+              Institute for Geospatial Research and Environmental Monitoring.
+              Spatial Innovation for Resilient Communities.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="LinkedIn"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"
+                  /></svg
+              ></a>
+              <a href="#" aria-label="X (Twitter)"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-7-6.2 7H1.4l8.1-9.3L1 2h7l4.9 6.4L18.9 2zm-1.2 18h1.9L7.3 4H5.3l12.4 16z"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li>
+                <a href="services.html#acquisition"
+                  >Data Acquisition &amp; Integration</a
+                >
+              </li>
+              <li>
+                <a href="services.html#analytics"
+                  >Data Modelling &amp; Analytics</a
+                >
+              </li>
+              <li>
+                <a href="services.html#insight">Research &amp; Consultation</a>
+              </li>
+              <li>
+                <a href="services.html#solutions">Training</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:info@igrem.org">info[at]igrem.org</a></li>
+            </ul>
+          </div>
         </div>
 
-        <div>
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="about.html">About</a></li>
-          </ul>
+        <div class="footer-bottom">
+          <span
+            >&copy; <span class="current-year">2026</span> IGREM &mdash;
+            Institute for Geospatial Research and Environmental Monitoring.
+          </span>
+          <span>All rights reserved.</span>
         </div>
       </div>
-
-      <p class="copyright">© 2026 IGREM. All rights reserved.</p>
     </footer>
+
+    <button class="to-top" aria-label="Back to top">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <script src="js/main.js"></script>
   </body>
 </html>

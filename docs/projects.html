@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects — IGREM | Geospatial Intelligence in Practice</title>
+    <meta
+      name="description"
+      content="Explore IGREM's portfolio: maritime governance in the Gulf of Guinea, digital inclusion mapping in Nigeria, GIS-enabled cataract care, and CoastWatch Lagos flood resilience."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%231F4D3F'/%3E%3Cpath d='M24 10c-9 8-9 20 0 28 9-8 9-20 0-28z' fill='none' stroke='%23A9DCCB' stroke-width='2'/%3E%3Ccircle cx='24' cy='22' r='4' fill='%23C2703D'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <!-- ===================== HEADER / NAV ===================== -->
+    <header class="site-header is-solid">
+      <div class="nav-inner">
+        <a href="index.html" class="brand">
+          <svg
+            class="brand-mark"
+            viewBox="0 0 48 48"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <circle
+              cx="24"
+              cy="24"
+              r="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              opacity="0.55"
+            />
+            <path
+              d="M24 4 V44 M4 24 H44"
+              stroke="currentColor"
+              stroke-width="1"
+              opacity="0.35"
+            />
+            <path
+              d="M24 10 C 15 18, 15 30, 24 38 C 33 30, 33 18, 24 10 Z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <circle cx="24" cy="22" r="4.2" fill="currentColor" />
+          </svg>
+          <span class="brand-word"
+            >IGREM<small>Geospatial Research Institute</small></span
+          >
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-outline btn-text"
+            >Get in Touch</a
+          >
+          <button
+            class="hamburger"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Mobile">
+        <a href="index.html"><span class="num">01</span> Home</a>
+        <a href="services.html"><span class="num">02</span> Services</a>
+        <a href="projects.html"><span class="num">03</span> Projects</a>
+        <a href="about.html"><span class="num">04</span> About</a>
+        <a href="contact.html"><span class="num">05</span> Contact</a>
+      </nav>
+      <div class="mobile-meta">
+        Ibadan, Oyo State, Nigeria<br />hello@igrem.org
+      </div>
+    </div>
+
+    <main>
+      <!-- ===================== PAGE HEADER ===================== -->
+      <section class="page-header">
+        <div class="container">
+          <span class="breadcrumb">IGREM / Projects</span>
+          <h1>Work &amp; Impact</h1>
+          <p class="lead">
+            IGREM's portfolio demonstrates the transformative potential of
+            geospatial intelligence as a unifying force across sectors —
+            bridging the gap between information and action.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECT INDEX (quick jump) ===================== -->
+      <section class="section-sm bg-paper-dim">
+        <div class="container reveal">
+          <div class="grid grid-2" style="gap: var(--space-sm)">
+            <a
+              href="#maritime"
+              class="tag-pill"
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: 0.9em 1.2em;
+                font-size: 0.85rem;
+              "
+              >Maritime Governance &mdash; Gulf of Guinea <span>&rarr;</span></a
+            >
+            <a
+              href="#connectivity"
+              class="tag-pill"
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: 0.9em 1.2em;
+                font-size: 0.85rem;
+              "
+              >Digital Inclusion &mdash; Nigeria <span>&rarr;</span></a
+            >
+            <a
+              href="#clearsight"
+              class="tag-pill"
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: 0.9em 1.2em;
+                font-size: 0.85rem;
+              "
+              >Cataract Care &mdash; Northeast Nigeria <span>&rarr;</span></a
+            >
+            <a
+              href="#coastwatch"
+              class="tag-pill"
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: 0.9em 1.2em;
+                font-size: 0.85rem;
+              "
+              >CoastWatch Lagos &mdash; Flood Resilience <span>&rarr;</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECT 1: MARITIME / GULF OF GUINEA ===================== -->
+      <section class="section coord-frame" id="maritime">
+        <!-- <span class="coord-tag tl">PROJECT 01</span> -->
+        <div class="container">
+          <div class="split reveal">
+            <div class="split-media" style="aspect-ratio: 4/4.6">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="https://images.pexels.com/videos/27469034/aerial-photography-blue-boat-cinematic-27469034.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              >
+                <source
+                  src="https://videos.pexels.com/video-files/27469034/12150510_1920_1080_60fps.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <span class="media-frame-tag">AIS + SAR FUSION</span>
+            </div>
+            <div class="split-text">
+              <span class="eyebrow">Maritime governance</span>
+              <h2>Illuminating Invisible Fishing in the Gulf of Guinea</h2>
+              <p class="lede">
+                Strengthening maritime governance by making "invisible" fishing
+                activity visible across Nigeria's Exclusive Economic Zone and
+                the wider West Central Gulf of Guinea.
+              </p>
+              <p>
+                Illegal, unreported, and unregulated (IUU) fishing threatens
+                marine sustainability, food security, and economic stability
+                across the Gulf of Guinea. Vessels can disable transponders,
+                transmit misleading signals, or operate without AIS altogether —
+                creating blind spots that obscure true fishing effort.
+              </p>
+              <p>
+                IGREM applies a multi-sensor, GeoAI-driven framework that
+                integrates AIS data from Global Fishing Watch with
+                satellite-based vessel detections from Synthetic Aperture Radar
+                (SAR) and optical imagery, cross-referencing datasets to reveal
+                the extent of "fishing obscurement."
+              </p>
+
+              <p
+                style="
+                  font-weight: 600;
+                  color: var(--color-ink);
+                  margin-top: var(--space-md);
+                "
+              >
+                Key outputs
+              </p>
+              <ul class="outputs-list">
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >High-resolution spatial maps of fishing effort and
+                  obscurement hotspots
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >Compliance transparency metrics for evaluating vessel
+                  behavior
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >An interactive web-based dashboard for spatio-temporal
+                  fishing dynamics
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >A policy brief translating technical findings into
+                  recommendations for the FCWC
+                </li>
+              </ul>
+              <div style="margin-top: var(--space-md)">
+                <span class="tag-pill">GeoAI</span>
+                <span class="tag-pill">SAR &amp; Optical Imagery</span>
+                <span class="tag-pill">AIS Tracking</span>
+                <span class="tag-pill">Policy Brief</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECT 2: DIGITAL INCLUSION ===================== -->
+      <section class="section bg-paper-dim coord-frame" id="connectivity">
+        <!-- <span class="coord-tag tl">PROJECT 02</span> -->
+        <div class="container">
+          <div class="split reverse reveal">
+            <div class="split-media" style="aspect-ratio: 4/4.6">
+              <img
+                src="assets/img/makoko-community.jpg"
+                alt="Aerial view of Makoko, a waterfront community in Lagos, Nigeria, where digital connectivity research was conducted."
+              />
+              <span class="media-frame-tag">MAKOKO, LAGOS</span>
+            </div>
+            <div class="split-text">
+              <span class="eyebrow">Digital inclusion</span>
+              <h2>
+                Reframing Digital Inclusion: A GeoAI Assessment of Internet
+                Connectivity
+              </h2>
+              <p class="lede">
+                Challenging conventional coverage maps to reveal where internet
+                access is genuinely available, affordable, and usable — street
+                by street.
+              </p>
+              <p>
+                Despite expanding broadband infrastructure, millions in Nigeria
+                remain digitally excluded due to gaps in access, affordability,
+                and usability that operator-reported coverage maps fail to
+                capture. Makoko, a densely populated waterfront community in
+                Lagos, exemplifies these disparities.
+              </p>
+              <p>
+                IGREM's
+                <strong>"True Connectivity" framework</strong> integrates
+                satellite imagery, infrastructure data, demographic indicators,
+                and field validation to measure three dimensions of meaningful
+                access: <em>availability</em>, <em>affordability</em>, and
+                <em>usability</em> — enhanced with GeoAI models that predict
+                connectivity in data-scarce areas.
+              </p>
+
+              <p
+                style="
+                  font-weight: 600;
+                  color: var(--color-ink);
+                  margin-top: var(--space-md);
+                "
+              >
+                Key outputs
+              </p>
+              <ul class="outputs-list">
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >High-resolution, street-level connectivity maps
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >Infrastructure vulnerability analysis against climate-related
+                  hazards
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >Spatial suitability analysis for future network expansion
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >A replicable model for understanding digital exclusion across
+                  developing regions
+                </li>
+              </ul>
+              <div style="margin-top: var(--space-md)">
+                <span class="tag-pill">GeoAI</span>
+                <span class="tag-pill">Infrastructure Mapping</span>
+                <span class="tag-pill">Demographic Data</span>
+                <span class="tag-pill">Field Validation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECT 3: CLEARSIGHT NIGERIA ===================== -->
+      <section class="section coord-frame" id="clearsight">
+        <span class="coord-tag tl">PROJECT 03</span>
+        <div class="container">
+          <div class="split reveal">
+            <div class="split-media" style="aspect-ratio: 4/4.6">
+              <img
+                src="https://images.pexels.com/photos/33127835/pexels-photo-33127835.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Satellite mapping imagery representative of GIS-enabled patient tracking infrastructure."
+              />
+              <span class="media-frame-tag">GIS PATIENT TRACKING</span>
+            </div>
+            <div class="split-text">
+              <span class="eyebrow">Public health</span>
+              <h2>
+                Restoring Sight: A GIS-Enabled Approach to Eliminating Cataract
+                Blindness
+              </h2>
+              <p class="lede">
+                Eliminating preventable cataract blindness in Nigeria by closing
+                the gap between diagnosis and treatment completion.
+              </p>
+              <p>
+                Cataract blindness persists in Northeast Nigeria not because
+                surgery is unavailable, but because patients are often not
+                identified early and frequently drop off between diagnosis and
+                treatment due to financial, logistical, and social barriers.
+              </p>
+              <p>
+                IGREM partnered with <strong>ClearSight Nigeria</strong> to
+                design a GIS-enabled patient identification, tracking, and
+                referral system. Free community screenings in markets and places
+                of worship feed patients into a centralized platform that maps
+                both demand (patients) and supply (treatment centers) —
+                optimizing referrals and coordinating transport, surgery cost
+                coverage, and follow-up.
+              </p>
+              <p>
+                Early projections from an embedded randomized controlled trial
+                suggest combining financial assistance with active tracking can
+                lift treatment completion rates to <strong>over 80%</strong>.
+              </p>
+
+              <p
+                style="
+                  font-weight: 600;
+                  color: var(--color-ink);
+                  margin-top: var(--space-md);
+                "
+              >
+                Key outputs
+              </p>
+              <ul class="outputs-list">
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >Centralized GIS-enabled patient tracking platform
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >Demand-supply mapping of patients against treatment
+                  facilities
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >End-to-end logistics management for transport and surgery
+                  support
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >RCT framework evaluating treatment-completion outcomes
+                </li>
+              </ul>
+              <div style="margin-top: var(--space-md)">
+                <span class="tag-pill">GIS Tracking</span>
+                <span class="tag-pill">Healthcare Logistics</span>
+                <span class="tag-pill">RCT Evaluation</span>
+                <span class="tag-pill">Community Outreach</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECT 4: COASTWATCH LAGOS ===================== -->
+      <section class="section bg-paper-dim coord-frame" id="coastwatch">
+        <span class="coord-tag tl">PROJECT 04</span>
+        <div class="container">
+          <div class="split reverse reveal">
+            <div class="split-media" style="aspect-ratio: 4/4.6">
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="https://images.pexels.com/videos/3574631/free-video-3574631.jpg?auto=compress&cs=tinysrgb&w=1200"
+              >
+                <source
+                  src="https://videos.pexels.com/video-files/3574631/3574631-uhd_2560_1440_30fps.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <span class="media-frame-tag">IKORODU &amp; BADAGRY</span>
+            </div>
+            <div class="split-text">
+              <span class="eyebrow">Climate resilience</span>
+              <h2>CoastWatch Lagos: Community-Powered Coastal Intelligence</h2>
+              <p class="lede">
+                A distributed early warning system addressing the growing risk
+                of urban flooding in Lagos's coastal communities.
+              </p>
+              <p>
+                Rising sea levels, extreme rainfall, and inadequate drainage are
+                driving more frequent flooding in Lagos's low-lying and informal
+                coastal settlements — yet access to timely, localized warnings
+                remains extremely limited.
+              </p>
+              <p>
+                CoastWatch Lagos integrates three components: a network of
+                <strong>low-cost, solar-powered monitoring stations</strong>
+                capturing real-time water level and rainfall data; a
+                <strong>cloud-based geospatial intelligence platform</strong>
+                that detects emerging flood risk and issues alerts via SMS and
+                messaging platforms; and a
+                <strong>community engagement layer</strong> of trained
+                "Community Flood Champions" who validate data and disseminate
+                warnings.
+              </p>
+              <p>
+                The pilot phase focuses on flood-prone coastal and lagoon-front
+                communities across Ikorodu and Badagry, evaluating both
+                technical performance and social impact.
+              </p>
+
+              <p
+                style="
+                  font-weight: 600;
+                  color: var(--color-ink);
+                  margin-top: var(--space-md);
+                "
+              >
+                Key outputs
+              </p>
+              <ul class="outputs-list">
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >Network of solar-powered environmental monitoring stations
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >Real-time flood-risk dashboard for institutional stakeholders
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >SMS-based early warning alerts for residents
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M20 6 9 17l-5-5" /></svg
+                  >A scalable coastal intelligence blueprint for other African
+                  cities
+                </li>
+              </ul>
+              <div style="margin-top: var(--space-md)">
+                <span class="tag-pill">IoT Sensors</span>
+                <span class="tag-pill">Early Warning Systems</span>
+                <span class="tag-pill">Community Engagement</span>
+                <span class="tag-pill">ClimateTech</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CTA BAND ===================== -->
+      <section class="cta-band coord-frame">
+        <span class="coord-tag tl">FIG. 07 &mdash; PARTNER WITH US</span>
+        <div class="container">
+          <div class="reveal">
+            <span class="eyebrow" style="justify-content: center"
+              >Have a project in mind?</span
+            >
+            <h2>Let's discuss how this approach applies to your context</h2>
+            <div class="cta-band-actions">
+              <a href="contact.html" class="btn btn-primary"
+                >Start a Conversation</a
+              >
+              <a href="services.html" class="btn btn-outline"
+                >See Our Services</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-brand">
+              <svg
+                viewBox="0 0 48 48"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  opacity="0.55"
+                />
+                <path
+                  d="M24 10 C 15 18, 15 30, 24 38 C 33 30, 33 18, 24 10 Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <circle cx="24" cy="22" r="4.2" fill="currentColor" />
+              </svg>
+              IGREM
+            </div>
+            <p>
+              Institute for Geospatial Research and Environmental Monitoring.
+              Spatial Innovation for Resilient Communities.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="LinkedIn"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"
+                  /></svg
+              ></a>
+              <a href="#" aria-label="X (Twitter)"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-7-6.2 7H1.4l8.1-9.3L1 2h7l4.9 6.4L18.9 2zm-1.2 18h1.9L7.3 4H5.3l12.4 16z"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Projects</h4>
+            <ul>
+              <li>
+                <a href="projects.html#maritime">Gulf of Guinea Maritime</a>
+              </li>
+              <li>
+                <a href="projects.html#connectivity">Digital Inclusion</a>
+              </li>
+              <li><a href="projects.html#clearsight">ClearSight Nigeria</a></li>
+              <li><a href="projects.html#coastwatch">CoastWatch Lagos</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:info@igrem.org">info@igrem.org</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >&copy; <span class="current-year">2026</span> IGREM &mdash;
+            Institute for Geospatial Research and Environmental Monitoring.
+          </span>
+          <span>All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" aria-label="Back to top">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
